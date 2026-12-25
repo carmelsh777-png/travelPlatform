@@ -1,5 +1,4 @@
 const { spawn } = require('node:child_process');
-const { createHash, timingSafeEqual } = require('node:crypto');
 const { createReadStream, realpathSync } = require('node:fs');
 const { realpath, stat } = require('node:fs/promises');
 const { createServer } = require('node:http');
@@ -16,17 +15,8 @@ if (!Number.isInteger(port) || port < 1024 || port > 65535) {
 }
 const root = realpathSync(path.join(__dirname, 'public'));
 const url = hosted ? new URL(process.env.TRIP_PUBLIC_ORIGIN || process.env.RENDER_EXTERNAL_URL || '').origin : 'http://' + host + ':' + port;
-const authPassword = process.env.TRIP_AUTH_PASSWORD || '';
-if (hosted && (!url.startsWith('https://') || !process.env.DATABASE_URL || authPassword.length < 20)) {
-  throw new Error('Hosted deployment requires an HTTPS origin, DATABASE_URL and a strong TRIP_AUTH_PASSWORD.');
-}
-const authUser = process.env.TRIP_AUTH_USER || 'trip';
-const hash = value => createHash('sha256').update(value).digest();
-const expectedAuth = hash(authUser + ':' + authPassword);
-function authorized(request) {
-  if (!authPassword) return !hosted;
-  const match = /^Basic ([A-Za-z0-9+/=]+)$/i.exec(request.headers.authorization || '');
-  return Boolean(match && timingSafeEqual(hash(Buffer.from(match[1], 'base64')), expectedAuth));
+if (hosted && (!url.startsWith('https://') || !process.env.DATABASE_URL)) {
+  throw new Error('Hosted deployment requires an HTTPS origin and DATABASE_URL.');
 }
 let state;
 async function initState() {
@@ -125,10 +115,6 @@ const server = createServer(async (request, reply) => {
     } catch {
       reply.writeHead(503).end();
     }
-    return;
-  }
-  if (!authorized(request)) {
-    reply.writeHead(401, { 'WWW-Authenticate': 'Basic realm="Private travel planner", charset="UTF-8"' }).end('Authentication required');
     return;
   }
   if (pathname === '/api/state') return stateRequest(request, reply);

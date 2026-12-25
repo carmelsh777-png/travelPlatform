@@ -34,11 +34,11 @@
 
 אחרי עריכת קוד בצד הדפדפן, רעננו את הדף. אחרי עריכת קוד בצד השרת, הפעילו את השרת מחדש.
 
-## Private cloud deployment
+## Cloud deployment
 
 - Node.js 22.13+ (24 LTS recommended), `npm ci`, then `npm start`.
-- Set `NODE_ENV=production`, `DATABASE_URL` (CockroachDB PostgreSQL connection URI for a dedicated database with `sslmode=verify-full`), and `TRIP_AUTH_PASSWORD` (random password, at least 20 characters). Optional `TRIP_AUTH_USER` defaults to `trip`.
+- Set `NODE_ENV=production` and `DATABASE_URL` (CockroachDB PostgreSQL connection URI for a dedicated database with `sslmode=verify-full`).
 - Render provides `PORT` and `RENDER_EXTERNAL_URL`. For other hosts specify `TRIP_PUBLIC_ORIGIN` as the exact HTTPS origin. Set health check path to `/healthz`. No secret belongs in source or the browser.
-- All application pages, files and state API require HTTP Basic authentication in hosted mode. HTTPS is required. Local mode remains bound to 127.0.0.1 and continues using SQLite by default.
+- Application pages and the state API are accessible without a login. Anyone with the URL can view and edit the shared trip. Hosted mode requires HTTPS. Local mode remains bound to 127.0.0.1 and continues using SQLite by default.
 - To transfer a previously used local planner, securely supply the cloud DATABASE_URL to a local shell and run `node import-local.cjs data/trip.sqlite`. Entries are validated, and existing cloud entries are not overwritten; no local file is changed. Browser-only edits remain in their original browser and need export/import if they were never saved to SQLite.
 - Reload from another device to see shared saved changes. This is shared persistence, not live collaborative cursors or instant updates.
