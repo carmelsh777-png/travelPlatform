@@ -1,0 +1,31 @@
+.expenses-page{max-width:1260px;padding-block:26px 42px}
+.expenses-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:16px}
+.expenses-heading h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:0}
+.expenses-heading .field{width:min(300px,100%);margin:0}
+.expense-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px;margin-bottom:16px}
+.expense-total,.expense-editor,.expense-history{border:1px solid var(--line);border-radius:16px;background:var(--white);padding:16px;min-width:0}
+.expense-total{background:#eff5ec}
+.expense-total h2{margin:0;font-size:15px;color:var(--muted)}
+.expense-total .total-amount{display:block;margin-block:3px 8px;font-size:27px;line-height:1.2;font-weight:800;direction:ltr;text-align:right}
+.expense-total dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.expense-total dt{font-weight:750}
+.expense-total dd{margin:0;color:var(--muted);font-size:13px}
+.expense-balance{margin:9px 0 0;padding-top:7px;border-top:1px solid #d8e4d7;font-size:13px;color:var(--green)}
+.expenses-layout{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:14px;align-items:start}
+.expenses-layout h2{margin:0 0 10px;font-size:21px}
+.expense-editor fieldset{border:0;margin:0;padding:0;min-width:0}
+.expense-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.expense-actions,.expense-row-actions{display:flex;gap:6px;flex-wrap:wrap}
+.expense-preview,.expense-empty{color:var(--muted);margin:0 0 10px;font-size:14px}
+.expense-preview:empty{display:none}
+.expense-group{padding-block:8px;border-top:1px solid var(--line)}
+.expense-group h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:16px;margin:0 0 6px}
+.expense-group h3 small{color:var(--muted);font-size:13px;font-weight:600}
+.expense-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;padding:8px;background:#f8faf6;border-radius:8px;margin-bottom:5px}
+.expense-row strong{overflow-wrap:anywhere}
+.expense-row p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.expense-row> bdi{font-size:15px;font-weight:800;white-space:nowrap}
+.expense-row-actions button{border:0;background:transparent;border-radius:6px;padding:5px;font-size:13px}
+.expense-row-actions button:hover{background:var(--mint)}
+@media(max-width:760px){.expenses-layout{grid-template-columns:1fr}.expenses-page{padding-top:16px}}
+@media(max-width:480px){.expenses-heading{flex-wrap:wrap}.expenses-heading .field{width:100%}.expense-row{grid-template-columns:minmax(0,1fr) auto}.expense-row-actions{grid-column:1/-1}}

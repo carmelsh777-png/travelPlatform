@@ -1,0 +1,692 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eastbound Trip//Tasks 2027//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:הכנות לטיול סין ווייטנאם
+BEGIN:VEVENT
+UID:task-2026-12-06@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:לבדוק דרכונים וכרטיסים קיימים
+DESCRIPTION:יעד תכנון\nבהנחת שני דרכונים ישראל
+ יים רגילים. לוודא שמות\, עמודים פנויים\, ת
+ וקף\, נחיתה בגוואנג׳ו ב־7/4 לפי הכרטיס והג
+ עה בפועל לישראל אחרי החזור ב־20/5. לווייטנ
+ אם לבדוק לפחות שישה חודשי תוקף ממועד הכנ
+ יסה ושני עמודים פנויים. לחדש לפני בקשות ו
+ יזה אם נדרש.\n\nרשות התיירות של וייטנאם · ht
+ tps://vietnam.travel/plan-your-trip/visa-requirements/\nשגרירות ס
+ ין בישראל · ויזה · https://il.china-embassy.gov.cn/eng/lsfw/
+ visa/202507/t20250711_11669018.htm
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2026-12-13@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:לקבוע תור למרפאת מטיילים
+DESCRIPTION:יעד תכנון\nלקבוע לינואר או לתחילת פ
+ ברואר. לאסוף פנקסי חיסונים\, מרשמים ומסלו
+ ל מפורט.\n\nמשרד הבריאות · מרפאות מטיילים 
+ · https://www.gov.il/he/service/vaccination_abroad
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2026-12-20@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:לבדוק ביטוח וביטול נסיעה
+DESCRIPTION:יעד תכנון\nלבדוק כיסוי בשתי המדינו
+ ת עד הנחיתה בישראל\, כולל מערות\, שיט\, קיא
+ קים ולופ הא ג׳יאנג לפי אופן הביצוע. לברר 
+ כיסוי ביטול לפני התחייבויות כספיות.
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-01-10@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:לסגור לינה ראשונה\, חופשת הוי אן וליל
+ ה אחרון
+DESCRIPTION:יעד תכנון\nלהזמין לינה בגוואנג׳ו ל
+ פי הנחיתה\, בסיס בהוי אן או בחוף הא מי ל־28/
+ 4–4/5 ובפרט לחופשת 30/4–3/5\, ולוודא לינה בהא
+ נוי ב־19/5. להעדיף תנאי ביטול שתואמים את הט
+ יסות שעדיין פתוחות.\n\nממשלת וייטנאם · לוח
+  החופשות · https://en.baochinhphu.vn/viet-nam-announces-2027-publi
+ c-holiday-schedule-111261012155048477.htm
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-01-17@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:לתקן את סדר הביקורים בבייג׳ינג
+DESCRIPTION:יעד תכנון\n26/4 הוא יום שני והעיר האס
+ ורה סגורה בדרך כלל. הצעה: 25/4 העיר האסורה ו
+ כיכר טיאנאנמן\, 26/4 החומה במוטיאניו\, 27/4 אר
+ מון הקיץ ומקדש השמיים. כך גם האתרים הפנימ
+ יים בשני האחרונים נשארים ביום שלישי. לעד
+ כן את ההזמנות בהתאם.\n\nהעיר האסורה · שעות 
+ וביקור · https://intl.dpm.org.cn/visit\nכיכר טיאנאנמן 
+ · הזמנה · https://english.beijing.gov.cn/latest/news/202409/t202409
+ 23_3903395.html\nארמון הקיץ · שעות פתיחה · https://eng
+ lish.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/index.ht
+ ml\nמקדש השמיים · שעות פתיחה · https://english.beijin
+ g.gov.cn/specials/parktours/guidevisitors/templeofheaven/\nמוטיאני
+ ו · מידע רשמי · https://en.mutianyugreatwall.com/article/4DlCYu
+ BZ75h
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-01-24@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:לטפל בשתי הטיסות החסרות
+DESCRIPTION:יעד תכנון\nלהשלים את בייג׳ינג–דה נ
+ אנג ב־28/4 אם עדיין פתוחה\, ואת צ׳נגדו–ביי
+ ג׳ינג ב־24/4 אם טרם הוזמנה. לפני תשלום לבדו
+ ק כבודה\, כרטיס אחד מול כרטיסים נפרדים\, ה
+ עברה עצמית\, דרישות מעבר לדרכון ישראלי ומ
+ יקום ביקורת הגבולות הראשונה בווייטנאם. ל
+ שמור את הוכחת היציאה מסין.\n\nשגרירות סין 
+ בישראל · ויזה · https://il.china-embassy.gov.cn/eng/lsfw/visa/
+ 202507/t20250711_11669018.htm\nפורטל הוויזות הרשמי של 
+ וייטנאם · https://evisa.gov.vn/\nאזהרות מסע · המל״ל
+  · https://www.gov.il/he/Departments/DynamicCollectors/travel-warnings-ns
+ c
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-01-31@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:לפנות לבית חב״ד בצ׳נגדו
+DESCRIPTION:יעד תכנון\nלברר הרשמה לסדר הראשון ב
+ ־21/4\, כתובת האירוע\, שעה ולשמור אישור. קיי
+ מים עמודים גם משנים קודמות. לוודא ישירות 
+ מול בית חב״ד שמדובר בסדר 2027 לפני הרשמה או
+  תשלום.\n\nבית חב״ד בצ׳נגדו · פרטי קשר · https
+ ://www.chabadchengdu.com/templates/articlecco_cdo/aid/2042598/jewish/Addre
+ ss-and-Directions.htm
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-02-07@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:להגיע למרפאת מטיילים
+DESCRIPTION:יעד תכנון\nעדיף בתחילת פברואר ובכל 
+ מקרה לכוון לעד 23/2\, שישה שבועות לפני היצי
+ אה. להביא את המסלול הכולל הא ג׳יאנג הכפרי
+ ת\, מערות וטיולי טבע. לברר התאמה אישית של 
+ חיסונים\, כלבת\, דלקת מוח יפנית\, מניעת עקי
+ צות ומלריה לפי האזורים המדויקים.\n\nמשרד ה
+ בריאות · מרפאות מטיילים · https://www.gov.il/he/servi
+ ce/vaccination_abroad\nCDC · בריאות מטיילים בווייטנא
+ ם · https://www.cdc.gov/yellow-book/hcp/asia/vietnam.html
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-02-14@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:לסגור את לופ הא ג׳יאנג ל־14–17/5
+DESCRIPTION:יעד תכנון\nלבחור מפעיל ונהג מקומי\, 
+ רכב או נהיגה עצמית. לקבל בכתב מה מכוסה בב
+ יטוח בהתאם לסוג הפעילות והכלי. לברר איסו
+ ף ולינה ב־13/5 לפני היציאה ללופ. בנהיגה עצמ
+ ית בלבד\, לבדוק הכרה ברישיון הבין־לאומי ו
+ בקטגוריית האופנוע מול הרשויות והביטוח ל
+ פני הזמנה.\n\nנהיגה ובטיחות בדרכים בווייט
+ נאם · https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-secu
+ rity\nמשרד התחבורה · רישיון בין־לאומי · https:
+ //www.gov.il/he/service/license-international
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-02-16@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:להשלים לינות והתאמת זמני מעברים
+DESCRIPTION:יעד תכנון\nלעבור על לינות הביניים ב
+ שתי המדינות לפי הגרסה הסופית. לבדוק הגעה 
+ מאוחרת בפונג נה ובהא ג׳יאנג\, לילה לפני ה
+ לופ ב־13/5 ותנאי ביטול. לשמור את מסמכי הלינ
+ ה הנדרשים לוויזה הסינית ואת כתובת הלינה 
+ הראשונה בכל מדינה.\n\nשגרירות סין בישראל ·
+  ויזה · https://il.china-embassy.gov.cn/eng/lsfw/visa/202507/t2025071
+ 1_11669018.htm
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-02-21@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:להכין תיק ויזה לסין ולבדוק נהלים
+DESCRIPTION:יעד תכנון\nאם אין ויזה סינית מתאימה
+ : להכין דרכונים\, תמונות\, מסלול\, הזמנות ט
+ יסה לרבות יציאה מסין ומסמכי לינה לפי הור
+ אות ויזת תייר L. לבדוק מול השגרירות תור\, מ
+ סירת דרכון\, אגרה וטביעות אצבע לפי הכללים
+  שפורסמו ל־2027.\n\nשגרירות סין בישראל · ויז
+ ה · https://il.china-embassy.gov.cn/eng/lsfw/visa/202507/t20250711_11669
+ 018.htm\nשגרירות סין · הודעת טביעות אצבע · http
+ s://il.china-embassy.gov.cn/eng/lsfw/visa/202512/t20251223_11781045.htm
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-03@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:להתחיל בקשת ויזה לסין
+DESCRIPTION:יעד תכנון\nלהגיש בקשה לכל נוסע ללא 
+ ויזה מתאימה. אחרי הבדיקה המקוונת לפעול ל
+ פי הנחיות השגרירות למסירת הדרכונים ולעק
+ וב אחר השלמות.\n\nשגרירות סין בישראל · ויז
+ ה · https://il.china-embassy.gov.cn/eng/lsfw/visa/202507/t20250711_11669
+ 018.htm\nמערכת הוויזות הסינית · https://consular.mfa.go
+ v.cn/VISA/
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-10@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:להגיש e‑Visa לווייטנאם
+DESCRIPTION:יעד תכנון\nבקשה לכל נוסע. למסלול הנ
+ וכחי יש כניסה אחת לווייטנאם. לוודא שהתוק
+ ף מכסה כניסה מתוכננת ב־28/4 ויציאה ב־20/5\, ע
+ ם מרווח אם הותר. אם הקונקשן בתוך וייטנאם\,
+  לזהות עם חברת התעופה היכן תעברו ביקורת ג
+ בולות ראשונה ולאשר את נתוני הכניסה לפי ה
+ טופס. אם הדרכון בשגרירות סין\, השתמשו בסר
+ יקה ברורה שלו.\n\nפורטל הוויזות הרשמי של ו
+ ייטנאם · https://evisa.gov.vn/\nרשות התיירות של ויי
+ טנאם · https://vietnam.travel/plan-your-trip/visa-requirements/
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-12@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:להכין חשבון רכבות ופרטי תחנות
+DESCRIPTION:יעד תכנון\nלהוסיף את שני הנוסעים ב־
+ 12306 ולאמת דרכונים. להכין תחנות וחלופות ל־
+ 9/4\, 14/4\, 16/4 ו־20/4. במעבר יאנגשו–פנגחואנג ל
+ בדוק זמן החלפה ומעבר בין תחנות. לבדוק שעת
+  פתיחת המכירה לכל קטע.\n\n12306 · הזמנת כרטיס
+ י רכבת · https://help.12306.cn/cms/answer/h5/00153182659543884208344
+ 0b580b2e0\n12306 · אימות דרכונים · https://kyfw.12306.cn/otn
+ /view/passportVerification.html
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-16@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:לשריין פעילויות ומעברים עם קיבולת מו
+ גבלת
+DESCRIPTION:יעד תכנון\nלבדוק חלון הזמנה לשיט נה
+ ר לי ב־11/4\, פארק היער בז׳אנגג׳יאג׳יה ב־17
+ –18/4 וטיאנמן ב־19/4. לבדוק גם את מרכז הפנדו
+ ת ב־22/4 ולשאן ב־23/4. בווייטנאם לבדוק זמינו
+ ת סיורי מערות\, אוטובוסים ומעבורות\, שיט ל
+ אן הא וקיאקים. לבחור מועדים רק אחרי בדיקת
+  החיבור ללינות ולמעברים.\n\nאתר השיט הרשמי
+  בנהר לי · https://en.liriver.com.cn/page/article/ylxl.ljjhy\nממ
+ שלת חונאן · פארק היער · https://www.enghunan.gov.cn/hnen
+ g/SP/sp2023/2023MayDay/202304/t20230426_29324679.html\nעיריית האי
+  פונג · מעבורת קאט בה · https://haiphong.gov.vn/lich-tau-
+ pha/lich-pha-dong-bai-hai-phong-cat-ba-nam-2026-734059\nמרכז הפנד
+ ות בצ׳נגדו · https://www.panda.org.cn/en/about/introduction/\nUN
+ ESCO · הבודהה הענק בלשאן · https://whc.unesco.org/en/list
+ /779/
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-20@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:לבדוק אישורי ויזה וביטוח
+DESCRIPTION:יעד תכנון\nלוודא שהדרכונים והאישור
+ ים התקבלו או לבדוק סטטוס ולתקן פרטים. בסי
+ ן לבדוק מועד כניסה\, מספר כניסות ומשך שהי
+ יה. בווייטנאם להשוות מספר דרכון ותאריכי 
+ תוקף. להשלים ביטוח עד הנחיתה בפועל\, כולל 
+ ההרחבות שסוכמו.\n\nשגרירות סין בישראל · וי
+ זה · https://il.china-embassy.gov.cn/eng/lsfw/visa/202507/t20250711_116
+ 69018.htm\nפורטל הוויזות הרשמי של וייטנאם · htt
+ ps://evisa.gov.vn/
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-23@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:להכין טלפונים\, תשלום וגיבויים
+DESCRIPTION:יעד תכנון\nלהגדיר Alipay ו־WeChat עם כרטי
+ ס זר\, לבדוק אימות\, גלישה ו־SMS\, ולהכין כרט
+ יס ומזומן לגיבוי. להוריד מפות\, תרגום\, כת
+ ובות מלונות ותחנות בשפת המקום. לסדר מסמכ
+ ים נגישים גם במצב טיסה.\n\nעיריית בייג׳ינג
+  · תשלומים למבקרים · https://english.beijing.gov.cn/specia
+ ls/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservi
+ ces/202404/t20240424_3635122.html
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-25@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:לבדוק מטען נייד\, תרופות ומסמכים
+DESCRIPTION:יעד תכנון\nאם לוקחים מטען נייד לטיס
+ ת הפנים ב־24/4\, לוודא סימון CCC קריא ודגם של
+ א נקרא להחזרה\, ולבדוק את מגבלות חברת התע
+ ופה. להשלים תרופות אישיות\, אישורים לפי ה
+ צורך והדפסת ויזת וייטנאם.\n\nרשות התעופה ה
+ סינית · מטענים ניידים · https://www.caac.gov.cn/English
+ /News/202507/t20250709_227894.html
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-26@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:רכבת 9/4 · גוואנג׳ו לגווילין
+DESCRIPTION:חלון הזמנה\nפתיחה צפויה לפי חלון 15 
+ הימים הכולל את יום הנסיעה. לבדוק את שעת ה
+ פתיחה המקומית\, מצב הביקוש בגואנגשי ולהו
+ ציא כרטיס לפי הדרכון.\n\n12306 · הזמנת כרטיסי
+  רכבת · https://help.12306.cn/cms/answer/h5/001531826595438842083440b
+ 580b2e0
+CATEGORIES:חלון הזמנה
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-30@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:לבקש תמונות עדכניות מטרסות לונגג׳י
+DESCRIPTION:יעד תכנון\nלפנות למקום לינה באזור ה
+ טרסות ולבקש תמונות מהימים האחרונים של הכ
+ פר ונקודת התצפית שבהם שוקלים לבקר. להשאי
+ ר את הביקור ב־10/4 גמיש ולהחליט לפי מצב השד
+ ות בפועל.
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-03-31@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:רכבות 14/4 · יאנגשו לפנגחואנג
+DESCRIPTION:חלון הזמנה\nפתיחה צפויה ב־12306 למקטע
+ י הנסיעה של 14/4. לאמת כל קטע וזמן החלפה לפנ
+ י רכישה.\n\n12306 · הזמנת כרטיסי רכבת · https://hel
+ p.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0
+CATEGORIES:חלון הזמנה
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-02@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:רכבת 16/4 · פנגחואנג לז׳אנגג׳יאג׳יה
+DESCRIPTION:חלון הזמנה\nפתיחה צפויה לפי הכללים 
+ הנוכחיים. לבדוק בפועל את התחנות בשני הקצ
+ וות ואת שעת פתיחת המכירה.\n\n12306 · הזמנת כר
+ טיסי רכבת · https://help.12306.cn/cms/answer/h5/00153182659543884
+ 2083440b580b2e0
+CATEGORIES:חלון הזמנה
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-04@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:בדיקת יציאה וכרטיס כניסה לסין
+DESCRIPTION:יעד תכנון\nבדקו שינויים בטיסה\, דרי
+ שות כניסה ואזהרות מסע כולל הקונקשנים. מל
+ או את כרטיס הכניסה לסין אם התאריך זמין בפ
+ ורטל הרשמי החינמי\, או בכניסה. להכין את פר
+ טי טיסת ההגעה וכתובת הלינה בסינית.\n\nהגיר
+ ת סין · כרטיס כניסה · https://s.nia.gov.cn/ArrivalCardFill
+ ingPC/\nאזהרות מסע · המל״ל · https://www.gov.il/he/Departm
+ ents/DynamicCollectors/travel-warnings-nsc
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-05@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:לסגור מסמכים\, גלישה והגעה בגוואנג׳ו
+DESCRIPTION:יעד תכנון\nלוודא דרכונים מקוריים\, 
+ ויזות\, יציאה מסין\, ביטוח\, לינה והגעה למל
+ ון. להוריד עותקים\, לבדוק גלישה במצב טיסה 
+ ולעשות צ׳ק־אין כשנפתח. לבדוק מתי מתחילה 
+ חבילת הגלישה.
+CATEGORIES:יעד תכנון
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-06@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:ביום הטיסה · רכבת 20/4 לצ׳נגדו
+DESCRIPTION:חלון הזמנה\nפתיחה צפויה לכרטיס ז׳א
+ נגג׳יאג׳יה–צ׳נגדו. לבדוק מראש את שעת המ
+ כירה מול טיסת היציאה\, ולהכין דרך לרכוש ב
+ זמן או חלופה.\n\n12306 · הזמנת כרטיסי רכבת · ht
+ tps://help.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0
+CATEGORIES:חלון הזמנה
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-07@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:נחיתה בגוואנג׳ו · מסמכים\, גלישה וריש
+ ום לינה
+DESCRIPTION:בטיול\nלבדוק את תאריך הנחיתה בכרטי
+ ס. לוודא קליטת רשת\, תשלום והגעה למלון. במ
+ לון הרישום מטופל בידי מקום הלינה. אם בפוע
+ ל לנים מחוץ למלון\, לבדוק רישום בתוך 24 שעו
+ ת לפי ההנחיות.\n\nהגירת סין · רישום לינה · h
+ ttps://en.nia.gov.cn/n147418/n147463/c237273/content.html
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-08@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:לאמת מעבר לגווילין ורציף השיט
+DESCRIPTION:בטיול\nלבדוק תחנה מדויקת ל־9/4\, התרא
+ ות החג האזורי בגואנגשי וזמן הגעה. לוודא ר
+ ציף\, איסוף וזמני השיט ב־11/4. לשמור דרכוני
+ ם מקוריים לנסיעות הרכבת.\n\n12306 · הזמנת כרט
+ יסי רכבת · https://help.12306.cn/cms/answer/h5/0015318265954388420
+ 83440b580b2e0\nאתר השיט הרשמי בנהר לי · https://en.liri
+ ver.com.cn/page/article/ylxl.ljjhy\nמשרד התרבות הסיני · ח
+ ג גואנגשי · https://www.mct.gov.cn/whzx/qgwhxxlb/gx/202006/t20200
+ 603_854065.htm
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-13@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:לאמת את רכבות 14/4 ואת פארקי ז׳אנגג׳יא
+ ג׳יה
+DESCRIPTION:בטיול\nלאשר שכל הכרטיסים הונפקו\, כ
+ ולל ההחלפות. לבדוק כניסות לפארק ב־17–18/4\, 
+ כרטיס נפרד לטיאנמן ב־19/4\, מזג אוויר ושעות
+  רכבלים.\n\n12306 · הזמנת כרטיסי רכבת · https://hel
+ p.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0\nממשלת חו
+ נאן · פארק היער · https://www.enghunan.gov.cn/hneng/SP/sp2023
+ /2023MayDay/202304/t20230426_29324679.html
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-18@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART:20270418T120000Z
+DURATION:PT15M
+SUMMARY:להזמין עיר אסורה וטיאנאנמן ל־25/4
+DESCRIPTION:חלון הזמנה\nלפי סדר הביקור המוצע בל
+ בד. הכרטיסים לעיר האסורה צפויים להיפתח ב
+ ־20:00 שעון סין. לבדוק את 2027 באתר הרשמי ולהש
+ תמש בדרכונים. לוודא דרישת הזמנה נפרדת לכ
+ יכר לפי סוג הכרטיס והכניסה.\n\nהעיר האסורה
+  · שעות וביקור · https://intl.dpm.org.cn/visit\nעיריית 
+ בייג׳ינג · מועד פתיחת הזמנות · https://english.be
+ ijing.gov.cn/whatson/events/travelling/202406/t20240627_3730064.html\nכי
+ כר טיאנאנמן · הזמנה · https://english.beijing.gov.cn/late
+ st/news/202409/t20240923_3903395.html
+CATEGORIES:חלון הזמנה
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-19@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:לאשר את ליל הסדר ואת ההגעה לחומה
+DESCRIPTION:בטיול\nלאשר מול בית חב״ד מיקום ושעה
+  ל־21/4\, ולוודא רכבת לצ׳נגדו ב־20/4. אם אומצה
+  ההחלפה בבייג׳ינג\, לבדוק כניסה והסעה למו
+ טיאניו ל־26/4.\n\nבית חב״ד בצ׳נגדו · פרטי קש
+ ר · https://www.chabadchengdu.com/templates/articlecco_cdo/aid/2042598/j
+ ewish/Address-and-Directions.htm\nמוטיאניו · מידע רשמי ·
+  https://en.mutianyugreatwall.com/article/4DlCYuBZ75h
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-21@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:לאמת את הטיסה והכניסה לווייטנאם
+DESCRIPTION:בטיול\nלבדוק טיסה עם קונקשן\, כבודה\
+ , שדה ביקורת גבולות\, תוקף ויזה\, מסופים וה
+ סעה להוי אן. אם יש מעבר עצמי או שינוי בשדה
+  הכניסה\, לברר לפני הטיסה כיצד הוא משפיע ע
+ ל הכבודה והאישורים.\n\nפורטל הוויזות הרשמ
+ י של וייטנאם · https://evisa.gov.vn/\nרשות התיירות 
+ של וייטנאם · https://vietnam.travel/plan-your-trip/visa-requirem
+ ents/\nאזהרות מסע · המל״ל · https://www.gov.il/he/Departme
+ nts/DynamicCollectors/travel-warnings-nsc
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-23@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:צ׳ק־אין לטיסת צ׳נגדו–בייג׳ינג
+DESCRIPTION:בטיול\nלבדוק שדה ומסוף לפי הכרטיס\, 
+ הסעה\, כבודה ומטען נייד עם CCC אם נלקח. לאשר
+  את שעות ביקור 25–27/4 לפי הכרטיסים שהתקבלו
+ .\n\nרשות התעופה הסינית · מטענים ניידים · ht
+ tps://www.caac.gov.cn/English/News/202507/t20250709_227894.html\nהעיר 
+ האסורה · שעות וביקור · https://intl.dpm.org.cn/visit
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-26@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:לבדוק טופס PAI לפי שדה הכניסה
+DESCRIPTION:בדיקה מותנית\nלבדוק מחדש באתר ההגי
+ רה לפי השדה שבו נכנסים בפועל ב־28/4. לפי המ
+ קור הרשמי שנבדק\, המערכת הושקה כפיילוט בט
+ אן סון נהאט\, והפורטל כיום ממליץ על מילוי 
+ מראש. אם ההנחיות חלות על השדה בפועל\, למלא
+  בחלון העדכני ולשמור את ה־QR.\n\nמשרד ביטחו
+ ן הציבור של וייטנאם · PAI · https://en.mps.gov.vn/articl
+ e/immigration-department-launches-pre-arrival-information-system-177867040
+ 4\nהגירת וייטנאם · פורטל PAI · https://prearrival.immig
+ ration.gov.vn/\nפורטל הוויזות הרשמי של וייטנאם 
+ · https://evisa.gov.vn/
+CATEGORIES:בדיקה מותנית
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-27@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:צ׳ק־אין לדה נאנג והסעה להוי אן
+DESCRIPTION:בטיול\nלהכין עותק מודפס ודיגיטלי ש
+ ל e‑Visa\, כרטיס חזרה\, הוראות קונקשן\, וכתוב
+ ת הלינה בהוי אן. לאשר נהג או דרך הגעה מהשד
+ ה.\n\nפורטל הוויזות הרשמי של וייטנאם · https:/
+ /evisa.gov.vn/
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-04-28@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:כניסה לווייטנאם והמשך להוי אן
+DESCRIPTION:בטיול\nאחרי הביקורת לוודא שהכניסה 
+ תואמת לאישור\, להפעיל גלישה ולהגיע ללינה 
+ שנקבעה לחופשה. להסתמך על זמני הכרטיס לפי 
+ השעון המקומי.\n\nפורטל הוויזות הרשמי של וי
+ יטנאם · https://evisa.gov.vn/\nממשלת וייטנאם · לוח 
+ החופשות · https://en.baochinhphu.vn/viet-nam-announces-2027-public
+ -holiday-schedule-111261012155048477.htm
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-03@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:לאשר פונג נה ומערות ל־5–6/5
+DESCRIPTION:בטיול\nבסיום חופשת הוי אן לאשר את ה
+ מעבר ב־4/5\, בחירת המערות\, נקודת איסוף\, בי
+ טול במקרה של מזג אוויר\, ציוד וכיסוי הביט
+ וח לסיור שנבחר.\n\nממשלת וייטנאם · לוח החו
+ פשות · https://en.baochinhphu.vn/viet-nam-announces-2027-public-holid
+ ay-schedule-111261012155048477.htm
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-06@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:לאמת את האוטובוס מפונג נה לטאם קוק
+DESCRIPTION:בטיול\nלוודא נקודת איסוף\, שעת יציא
+ ה\, מקום לכבודה ושעת הגעה מול המפעיל ל־7/5.
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-09@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:לאשר מעבר לקאט בה ושיט בלאן הא
+DESCRIPTION:בטיול\nלוודא שהכרטיס ל־10/5 מכסה את מ
+ קטעי האוטובוס והעלייה לאי\, ולבדוק שינוי
+ י מעבורת לפי המפעיל. לאשר שיט וקיאקים ל־11
+ /5 לפי מזג הים.\n\nעיריית האי פונג · מעבורת 
+ קאט בה · https://haiphong.gov.vn/lich-tau-pha/lich-pha-dong-bai-hai-
+ phong-cat-ba-nam-2026-734059
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-12@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:לאשר מעבר ארוך ולופ הא ג׳יאנג
+DESCRIPTION:בטיול\nלאשר איסוף מקאט בה ב־13/5\, המש
+ ך דרך אזור האנוי ושעת הגעה משוערת. לתאם א
+ ת הלופ ל־14–17/5 עם המפעיל\, כולל ציוד\, מזג 
+ אוויר\, כיסוי ביטוח ולינה לפני היציאה.\n\nנ
+ היגה ובטיחות בדרכים בווייטנאם · https://www.gov
+ .uk/foreign-travel-advice/vietnam/safety-and-security
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-17@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:לאשר נסיעה להאנוי וטיסת חזור
+DESCRIPTION:בטיול\nלאשר את נסיעת 18/5 ולינה בהאנו
+ י. לבדוק שעה\, מסוף וקונקשן לטיסת 20/5\, ולהת
+ אים כיסוי ביטוחי לנחיתה בפועל בישראל.
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-19@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:צ׳ק־אין והגעה לשדה בהאנוי
+DESCRIPTION:בטיול\nלאשר הסעה לשדה במועד המתאים 
+ לשעת ההמראה\, לבדוק כבודה ולשים בתיק היד 
+ דרכונים\, תרופות ומסמכים. אם ההמראה אחרי 
+ חצות\, לבדוק את ערב היציאה מהמלון.
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:task-2027-05-20@eastbound-trip.local
+DTSTAMP:20261202T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:טיסת חזור · בדיקה אחרונה
+DESCRIPTION:בטיול\nלוודא שדה\, מסוף\, תאריך ושעת 
+ המראה לפי הכרטיס\, ולטפל בחידוש אוטומטי ש
+ ל חבילת גלישה אם קיים.
+CATEGORIES:בטיול
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

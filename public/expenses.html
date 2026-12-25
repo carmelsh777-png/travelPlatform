@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מעקב הוצאות | מסע מזרחה</title>
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="expenses.css?v=1">
+  <script src="data.js?v=9" defer></script>
+  <script src="expense-model.js?v=1" defer></script>
+  <script src="trip-store.js?v=2" defer></script>
+  <script src="expenses.js?v=1" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topinner">
+    <a class="brand" href="index.html#map"><span class="brand-icon" data-icon><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2 5.4-5.4 2 2-5.4z"/></svg></span><span>מסע מזרחה<small dir="ltr">EASTBOUND</small></span></a>
+    <nav aria-label="ניווט ראשי">
+      <a class="navbtn" href="index.html#map">המפה</a>
+      <a class="navbtn" href="index.html#route">לוח המסלול</a>
+      <a class="navbtn" href="index.html#travel">טיסות ומעברים</a>
+      <a class="navbtn" href="china-vietnam-task-calendar.html">לוח משימות</a>
+      <a class="navbtn active" href="expenses.html" aria-current="page">הוצאות</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap expenses-page">
+  <div class="expenses-heading">
+    <h1>מעקב הוצאות</h1>
+    <label class="field" for="expenseFilter">הצגת הוצאות<select id="expenseFilter" disabled><option value="all">כל ההוצאות</option></select></label>
+  </div>
+  <section id="expenseTotals" class="expense-totals" aria-label="סיכום הוצאות"></section>
+  <div class="expenses-layout">
+    <section class="expense-editor" aria-labelledby="expenseFormTitle">
+      <h2 id="expenseFormTitle">הוספת הוצאה</h2>
+      <form id="expenseForm">
+        <fieldset id="expenseFields" disabled>
+          <label class="field">תיאור<input name="title" required maxlength="120" placeholder="למשל רכבת לגווילין" dir="auto"></label>
+          <label class="field">שיוך ליום<select name="day"></select></label>
+          <div class="expense-pair">
+            <label class="field">סכום<input name="amount" type="text" inputmode="decimal" dir="ltr" required maxlength="16"></label>
+            <label class="field">מטבע<select name="currency"><option value="ILS">שקל · ILS</option><option value="CNY">יואן · CNY</option><option value="VND">דונג · VND</option><option value="USD">דולר · USD</option><option value="EUR">אירו · EUR</option></select></label>
+          </div>
+          <div class="expense-pair">
+            <label class="field">מי שילם<select name="payer" required><option value="">בחירה</option><option value="ofir">אופיר</option><option value="carmel">כרמל</option></select></label>
+            <label class="field">חלוקה<select name="split"></select></label>
+          </div>
+          <label class="field" id="customExpenseShare" hidden>החלק של אופיר<input name="ofir" type="text" inputmode="decimal" dir="ltr" maxlength="16"></label>
+          <p id="expensePreview" class="expense-preview" aria-live="polite"></p>
+          <div class="expense-actions"><button class="btn primary" id="saveExpense" type="submit">הוספת הוצאה</button><button class="btn outline" id="cancelExpense" type="button" hidden>ביטול עריכה</button></div>
+        </fieldset>
+      </form>
+    </section>
+    <section class="expense-history" aria-labelledby="expenseHistoryTitle">
+      <h2 id="expenseHistoryTitle">הוצאות לפי ימים</h2>
+      <div id="expenseGroups"><p class="expense-empty">טוען הוצאות…</p></div>
+    </section>
+  </div>
+</main>
+<div class="toast" id="expenseToast" role="status" hidden></div>
+<div id="databaseStatus" class="database-status" role="alert" hidden></div>
+</body>
+</html>

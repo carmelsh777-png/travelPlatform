@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="מפת הטיול האישי לסין ולווייטנאם, אפריל–מאי 2027">
+  <title>מסע מזרחה | סין ווייטנאם</title>
+  <link rel="stylesheet" href="style.css?v=12">
+  <script src="photos.js?v=9" defer></script>
+  <script src="data.js?v=9" defer></script>
+  <script src="route-lines.js?v=9" defer></script>
+  <script src="land.js" defer></script>
+  <script src="vendor/maplibre-gl.js" defer></script>
+  <script src="trip-store.js?v=2" data-start-app defer></script>
+</head>
+<body data-view="map">
+<header class="topbar">
+  <div class="wrap topinner">
+    <a class="brand" href="#" aria-label="מסע מזרחה, ראש העמוד"><span class="brand-icon" data-icon="compass"></span><span>מסע מזרחה<small dir="ltr">EASTBOUND</small></span></a>
+    <nav aria-label="ניווט ראשי">
+      <button class="navbtn active" data-tab="map"><span data-icon="map"></span> המפה</button>
+      <button class="navbtn" data-tab="route"><span data-icon="list"></span> לוח המסלול</button>
+      <button class="navbtn" data-tab="travel"><span data-icon="plane"></span> טיסות ומעברים</button>
+      <a class="navbtn" href="china-vietnam-task-calendar.html"><span data-icon="calendar"></span> לוח משימות</a>
+      <a class="navbtn" href="expenses.html"><span data-icon="wallet"></span> הוצאות</a>
+    </nav>
+    <button class="btn outline" id="addPin"><span data-icon="plus"></span><span>הוספת מקום</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <div class="eyebrow"><span></span> המסלול שלנו</div>
+      <h1>סין <i>ווייטנאם</i><span class="title-dot">.</span></h1>
+      <p class="tripdate"><span data-icon="calendar"></span><bdi>6.4–20.5.2027</bdi><span class="trip-sep">·</span>45 ימים<span class="trip-sep">·</span>2 מדינות</p>
+    </div>
+    <div class="country-switch" id="countries" aria-label="סינון לפי מדינה"></div>
+  </section>
+  <section aria-label="בחירת יום" class="daybar">
+    <div class="day-label"><span data-icon="calendar"></span> ימי הטיול</div>
+    <button id="allDays" class="chip all active" aria-pressed="true">כל הימים</button>
+    <div class="chips" id="chips" tabindex="0" aria-label="ימים לפי תאריך"></div>
+    <div class="chip-nav"><button class="iconbtn" id="earlier" aria-label="גלילה לימים מוקדמים" data-icon="right"></button><button class="iconbtn" id="later" aria-label="גלילה לימים מאוחרים" data-icon="left"></button></div>
+  </section>
+  <section id="mapPanel" class="map-layout">
+    <div class="map-card" aria-label="מפת מסלול אינטראקטיבית">
+      <div id="map" dir="ltr" tabindex="0" aria-label="מפת הטיול. מקשי החצים מזיזים את המפה ומקשי פלוס ומינוס משנים את התקריב.">
+        <div id="mapBase" aria-hidden="true" inert></div>
+        <canvas id="mapCanvas" aria-hidden="true"></canvas>
+        <div id="pins"></div>
+      </div>
+      <div class="map-heading"><span class="map-indicator"></span><span id="mapTitle">מפת המסלול</span></div>
+      <div class="map-controls">
+        <button class="iconbtn" id="zoomIn" aria-label="הגדלת מפה" data-icon="plus"></button>
+        <button class="iconbtn" id="zoomOut" aria-label="הקטנת מפה" data-icon="minus"></button>
+        <button class="iconbtn" id="fit" aria-label="התאמת המפה למסלול" data-icon="focus"></button>
+      </div>
+      <div class="map-footer">
+        <div id="mapLegend" class="legend" aria-label="מקרא אמצעי תחבורה"></div>
+        <div id="mapAttribution" class="attrib"><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></div>
+      </div>
+    </div>
+    <aside class="side-card" aria-label="פרטי המסלול" id="side"></aside>
+  </section>
+  <section id="routePanel" class="content-panel" hidden></section>
+  <section id="travelPanel" class="content-panel" hidden></section>
+  <details class="notes" id="notes"><summary><span data-icon="info"></span> הערות למסלול <span data-icon="down"></span></summary><ul></ul></details>
+  <footer><span>מסע מזרחה</span><span><bdi>6.4–20.5.2027</bdi> · סין ווייטנאם</span></footer>
+</main>
+<dialog id="photoDialog" class="photo-dialog">
+  <div class="photo-top"><button class="iconbtn" data-close aria-label="סגירת תמונה" data-icon="close"></button><div><h2></h2><span id="photoSubtitle"></span></div></div>
+  <img id="largePhoto" alt="">
+  <div class="photo-bottom"><button class="iconbtn" id="photoPrevious" aria-label="התמונה הקודמת" data-icon="right"></button><a id="photoSource" target="_blank" rel="noopener">מקור התמונה</a><button class="iconbtn" id="photoNext" aria-label="התמונה הבאה" data-icon="left"></button></div>
+</dialog>
+<dialog id="editDialog" class="edit-dialog">
+  <form id="editor">
+    <div class="modal-head"><h2 id="editTitle"></h2><button type="button" class="iconbtn" data-close aria-label="סגירה" data-icon="close"></button></div>
+    <div id="editFields"></div>
+    <div class="modal-actions"><button class="btn primary" type="submit">שמירה</button><button class="btn outline" type="button" data-close>ביטול</button><button class="btn danger" type="button" id="deletePin" hidden>הסרת מקום</button></div>
+  </form>
+</dialog>
+<dialog id="dayDialog" class="edit-dialog day-dialog" aria-labelledby="dayEditorTitle">
+  <div class="modal-head"><h2 id="dayEditorTitle"></h2><button type="button" class="iconbtn" data-close aria-label="סגירה" data-icon="close"></button></div>
+  <form id="dayPlanForm">
+    <label class="day-open-field"><input type="checkbox" id="dayOpen"> לא סגור</label>
+    <label class="field">תיאור היום<textarea id="dayDescription" rows="4" dir="auto" maxlength="3000"></textarea></label>
+    <button class="btn primary" type="submit">שמירת פרטי היום</button>
+  </form>
+  <section class="day-comments" aria-labelledby="dayCommentsTitle">
+    <h3 id="dayCommentsTitle">תגובות</h3>
+    <div id="dayComments" aria-live="polite"></div>
+    <form id="dayCommentForm">
+      <label class="field">תגובה חדשה<textarea id="dayComment" rows="2" dir="auto" maxlength="1500" required></textarea></label>
+      <button class="btn outline" type="submit">הוספת תגובה</button>
+    </form>
+  </section>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<div id="databaseStatus" class="database-status" role="alert" hidden></div>
+</body>
+</html>
