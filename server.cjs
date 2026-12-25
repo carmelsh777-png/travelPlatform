@@ -1,21 +1,40 @@
 const { spawn } = require('node:child_process');
+const { createHash, timingSafeEqual } = require('node:crypto');
 const { createReadStream, realpathSync } = require('node:fs');
 const { realpath, stat } = require('node:fs/promises');
 const { createServer } = require('node:http');
 const path = require('node:path');
 const { isObject, openState } = require('./state.cjs');
 
-const host = '127.0.0.1';
+const hosted = process.env.RENDER === 'true' || process.env.TRIP_HOSTED === '1' || process.env.NODE_ENV === 'production';
+const host = hosted ? '0.0.0.0' : '127.0.0.1';
 const customPort = process.argv.find(arg => arg.startsWith('--port='));
-const port = customPort ? Number(customPort.slice('--port='.length)) : 4174;
+const port = Number(customPort ? customPort.slice('--port='.length) : hosted ? process.env.PORT || 10000 : 4174);
 if (!Number.isInteger(port) || port < 1024 || port > 65535) {
   console.error('Use a port between 1024 and 65535.');
   process.exit(1);
 }
-
 const root = realpathSync(path.join(__dirname, 'public'));
-const url = 'http://' + host + ':' + port;
-const state = openState(process.env.EASTBOUND_DB_PATH || path.join(__dirname, 'data', 'trip.sqlite'));
+const url = hosted ? new URL(process.env.TRIP_PUBLIC_ORIGIN || process.env.RENDER_EXTERNAL_URL || '').origin : 'http://' + host + ':' + port;
+const authPassword = process.env.TRIP_AUTH_PASSWORD || '';
+if (hosted && (!url.startsWith('https://') || !process.env.DATABASE_URL || authPassword.length < 20)) {
+  throw new Error('Hosted deployment requires an HTTPS origin, DATABASE_URL and a strong TRIP_AUTH_PASSWORD.');
+}
+const authUser = process.env.TRIP_AUTH_USER || 'trip';
+const hash = value => createHash('sha256').update(value).digest();
+const expectedAuth = hash(authUser + ':' + authPassword);
+function authorized(request) {
+  if (!authPassword) return !hosted;
+  const match = /^Basic ([A-Za-z0-9+/=]+)$/i.exec(request.headers.authorization || '');
+  return Boolean(match && timingSafeEqual(hash(Buffer.from(match[1], 'base64')), expectedAuth));
+}
+let state;
+async function initState() {
+  state = process.env.DATABASE_URL
+    ? await require('./cockroach-state.cjs').openCockroachState(process.env.DATABASE_URL)
+    : openState(process.env.EASTBOUND_DB_PATH || path.join(__dirname, 'data', 'trip.sqlite'));
+}
+
 const media = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -41,12 +60,14 @@ function sendJson(reply, status, body) {
 async function stateRequest(request, reply) {
   const authority = request.headers.host;
   const origin = request.headers.origin;
-  if (![host + ':' + port, 'localhost:' + port].includes(authority) ||
-      origin && origin !== 'http://' + authority || request.headers['sec-fetch-site'] === 'cross-site') {
-    return sendJson(reply, 403, { error: 'Local same-origin requests only' });
+  const allowed = hosted
+    ? authority === new URL(url).host && (!origin || origin === url)
+    : [host + ':' + port, 'localhost:' + port].includes(authority) && (!origin || origin === 'http://' + authority);
+  if (!allowed || request.headers['sec-fetch-site'] === 'cross-site') {
+    return sendJson(reply, 403, { error: 'Same-origin requests only' });
   }
   try {
-    if (request.method === 'GET') return sendJson(reply, 200, state.snapshot());
+    if (request.method === 'GET') return sendJson(reply, 200, await state.snapshot());
     if (request.method !== 'PATCH' && request.method !== 'POST') {
       reply.setHeader('Allow', 'GET, PATCH, POST');
       return sendJson(reply, 405, { error: 'Method not allowed' });
@@ -69,11 +90,11 @@ async function stateRequest(request, reply) {
     let payload;
     try { payload = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch {}
     if (!isObject(payload)) return sendJson(reply, 400, { error: 'Invalid JSON object' });
-    if (request.method === 'POST') return sendJson(reply, 200, state.importBrowser(payload));
-    if (!state.update(payload)) return sendJson(reply, 400, { error: 'Invalid update' });
+    if (request.method === 'POST') return sendJson(reply, 200, await state.importBrowser(payload));
+    if (!await state.update(payload)) return sendJson(reply, 400, { error: 'Invalid update' });
     return sendJson(reply, 200, { saved: true });
   } catch (error) {
-    console.error('Trip state request failed:', error.message);
+    console.error('Trip state request failed:', error.code || 'unknown');
     if (!reply.destroyed) sendJson(reply, 500, { error: 'Could not access trip database' });
   }
 }
@@ -93,6 +114,23 @@ const server = createServer(async (request, reply) => {
     return;
   }
 
+  reply.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+  reply.setHeader('Referrer-Policy', 'no-referrer');
+  reply.setHeader('X-Frame-Options', 'DENY');
+  reply.setHeader('Cache-Control', 'no-store');
+  if (pathname === '/healthz' && (request.method === 'GET' || request.method === 'HEAD')) {
+    try {
+      if (state.health) await state.health();
+      reply.writeHead(200).end();
+    } catch {
+      reply.writeHead(503).end();
+    }
+    return;
+  }
+  if (!authorized(request)) {
+    reply.writeHead(401, { 'WWW-Authenticate': 'Basic realm="Private travel planner", charset="UTF-8"' }).end('Authentication required');
+    return;
+  }
   if (pathname === '/api/state') return stateRequest(request, reply);
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     reply.writeHead(405, { Allow: 'GET, HEAD' }).end();
@@ -149,7 +187,7 @@ server.on('error', error => {
   process.exitCode = 1;
 });
 
-server.listen(port, host, () => {
+initState().then(() => server.listen(port, host, () => {
   console.log('Eastbound Trip is running at ' + url);
   console.log('Press Ctrl+C in this window to stop the server.');
   if (process.platform === 'win32' && process.argv.includes('--open')) {
@@ -157,4 +195,7 @@ server.listen(port, host, () => {
     browser.on('error', () => console.log('Open ' + url + ' in your browser.'));
     browser.unref();
   }
+})).catch(err => {
+  console.error('Database initialization failed:', err.code || err.name);
+  process.exit(1);
 });

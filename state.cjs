@@ -53,6 +53,22 @@ function validEntry(group, key, value) {
   }
 }
 
+function validDayUpdate(group, key, value, mode) {
+  return group === 'days' && typeof key === 'string' && date.test(key) &&
+    (mode === 'details' && isObject(value) && typeof value.open === 'boolean' &&
+      (value.description === null || isText(value.description, 3000)) ||
+     mode === 'comment' && isText(value, 1500) && value.trim() !== '');
+}
+
+function applyDayUpdate(day, value, mode) {
+  if (mode === 'details') {
+    day.open = value.open;
+    day.description = value.description;
+  } else {
+    day.comments = [...(day.comments || []), value];
+  }
+}
+
 function openState(file) {
   mkdirSync(dirname(file), { recursive: true });
   const db = new DatabaseSync(file);
@@ -97,20 +113,11 @@ function openState(file) {
       write.run(group, key, JSON.stringify(value));
       return true;
     }
-    if (group !== 'days' || typeof key !== 'string' || !date.test(key)) return false;
-    const change = mode === 'details' && isObject(value) && typeof value.open === 'boolean' &&
-      (value.description === null || isText(value.description, 3000));
-    const append = mode === 'comment' && isText(value, 1500) && value.trim() !== '';
-    if (!change && !append) return false;
+    if (!validDayUpdate(group, key, value, mode)) return false;
     db.exec('BEGIN IMMEDIATE');
     try {
       const day = JSON.parse(read.get(group, key)?.value ?? '{}');
-      if (change) {
-        day.open = value.open;
-        day.description = value.description;
-      } else {
-        day.comments = [...(day.comments || []), value];
-      }
+      applyDayUpdate(day, value, mode);
       write.run(group, key, JSON.stringify(day));
       db.exec('COMMIT');
     } catch (error) {
@@ -123,4 +130,4 @@ function openState(file) {
   return { snapshot, importBrowser, update };
 }
 
-module.exports = { isObject, openState };
+module.exports = { isObject, openState, groups, validEntry, validDayUpdate, applyDayUpdate };
