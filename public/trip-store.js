@@ -72,7 +72,7 @@
  });
 
  if(appPage)ready.then(async()=>{
-  for(const src of ['app.js?v=13','map.js?v=9']){
+  for(const src of ['app.js?v=13','map.js?v=10']){
    await new Promise((resolve,reject)=>{
     const script=document.createElement('script');
     script.src=src;

@@ -2,17 +2,19 @@
 <html lang="he" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f8f4">
   <meta name="description" content="מפת הטיול האישי לסין ולווייטנאם, אפריל–מאי 2027">
   <title>מסע מזרחה | סין ווייטנאם</title>
   <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="mobile.css?v=1">
+  <script src="mobile-ui.js?v=1" defer></script>
   <script src="photos.js?v=9" defer></script>
   <script src="data.js?v=9" defer></script>
   <script src="route-lines.js?v=9" defer></script>
   <script src="land.js" defer></script>
   <script src="vendor/maplibre-gl.js" defer></script>
-  <script src="trip-store.js?v=2" data-start-app defer></script>
+  <script src="trip-store.js?v=3" data-start-app defer></script>
 </head>
 <body data-view="map">
 <header class="topbar">
@@ -52,16 +54,20 @@
       </div>
       <div class="map-heading"><span class="map-indicator"></span><span id="mapTitle">מפת המסלול</span></div>
       <div class="map-controls">
+        <button class="iconbtn" id="toggleLegend" aria-label="הצגת מקרא אמצעי תחבורה" aria-expanded="false" aria-controls="mapLegend" popovertarget="mapLegend" data-icon="info"></button>
         <button class="iconbtn" id="zoomIn" aria-label="הגדלת מפה" data-icon="plus"></button>
         <button class="iconbtn" id="zoomOut" aria-label="הקטנת מפה" data-icon="minus"></button>
         <button class="iconbtn" id="fit" aria-label="התאמת המפה למסלול" data-icon="focus"></button>
       </div>
       <div class="map-footer">
-        <div id="mapLegend" class="legend" aria-label="מקרא אמצעי תחבורה"></div>
         <div id="mapAttribution" class="attrib"><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></div>
       </div>
+      <div id="mapLegend" class="legend legend-popover" popover="auto" aria-label="מקרא אמצעי תחבורה"></div>
     </div>
-    <aside class="side-card" aria-label="פרטי המסלול" id="side"></aside>
+    <aside class="side-card" aria-label="פרטי המסלול" id="routeSheet">
+      <button class="sheet-handle" id="sheetHandle" type="button" aria-label="הרחבת רשימת התחנות" aria-controls="side" aria-expanded="false"><span class="sheet-grip" aria-hidden="true"></span></button>
+      <div class="sheet-content" id="side"></div>
+    </aside>
   </section>
   <section id="routePanel" class="content-panel" hidden></section>
   <section id="travelPanel" class="content-panel" hidden></section>

@@ -56,8 +56,8 @@ function syncVectorMap(){
  camera={...view};
 }
 function mapBounds(w=view.w,h=view.h){
- const narrow=w<=720;
- const sidebar=$('side').getBoundingClientRect();
+ const narrow=w<=900;
+ const sidebar=$('routeSheet').getBoundingClientRect();
  const strip=$('allDays').closest('.daybar').getBoundingClientRect();
  return {left:narrow?42:52, right:narrow?w-6:w-sidebar.width-24,
    top:Math.min(h*.58,strip.bottom+7), bottom:narrow?sidebar.top-6:h-29};
@@ -367,3 +367,5 @@ $('mapLegend').innerHTML=Object.entries(routeModes).map(([mode,{name,color}])=>'
 fitMap();
 setupVectorMap();
 document.fonts?.ready.then(schedule);
+window.addEventListener('trip:sheetchange', schedule);
+window.addEventListener('trip:sheetresize', fitMap);
